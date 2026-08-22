@@ -258,3 +258,102 @@ setInterval(() => {
   slides[currentSlide].classList.add("active");
 
 }, 3000);
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const btn = document.getElementById("readMoreBtn");
+    const text = document.getElementById("aboutText");
+
+    btn.addEventListener("click", function () {
+
+        if (text.classList.contains("collapsed")) {
+            text.classList.remove("collapsed");
+            text.classList.add("expanded");
+            btn.textContent = "Read Less";
+        } else {
+            text.classList.remove("expanded");
+            text.classList.add("collapsed");
+            btn.textContent = "Read More";
+        }
+
+    });
+
+});
+
+document.querySelectorAll('.bio-toggle-btn').forEach(button => {
+
+    button.addEventListener('click', function () {
+
+        const bio = this.previousElementSibling;
+
+        if (bio.classList.contains('collapsed')) {
+
+            bio.classList.remove('collapsed');
+            bio.classList.add('expanded');
+            this.textContent = 'Read Less';
+
+        } else {
+
+            bio.classList.remove('expanded');
+            bio.classList.add('collapsed');
+            this.textContent = 'Read More';
+
+        }
+    });
+
+});
+
+document.querySelectorAll('.leader-bio').forEach(bio => {
+
+    const btn = bio.nextElementSibling;
+
+    if (bio.scrollHeight <= 140) {
+        btn.style.display = 'none';
+    }
+
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const container = document.querySelector(".centres-grid");
+    const cards = document.querySelectorAll(".centre-card");
+    const dots = document.querySelectorAll(".dot");
+
+    // Click on dots
+    dots.forEach((dot, index) => {
+
+        dot.addEventListener("click", () => {
+
+            cards[index].scrollIntoView({
+                behavior: "smooth",
+                inline: "center"
+            });
+
+            dots.forEach(d => d.classList.remove("active"));
+            dot.classList.add("active");
+        });
+
+    });
+
+    // Update active dot while swiping
+    container.addEventListener("scroll", () => {
+
+        let current = 0;
+
+        cards.forEach((card, index) => {
+            const rect = card.getBoundingClientRect();
+
+            if (rect.left >= 0 && rect.left < window.innerWidth / 2) {
+                current = index;
+            }
+        });
+
+        dots.forEach(d => d.classList.remove("active"));
+
+        if (dots[current]) {
+            dots[current].classList.add("active");
+        }
+
+    });
+
+});

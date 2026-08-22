@@ -99,23 +99,28 @@
 
       <div>
         <h3>Established in 2004</h3>
+        <div class="about-content">
+          <div class="about-text collapsed" id="aboutText">
+            <p>
+              Sathya Speed Skating Academy was founded in 2004 by
+              <strong>Mr. Sathiyamoorthy</strong>, Founder &amp; Chief Coach. His remarkable journey in competitive skating
+              and coaching has inspired hundreds of athletes to pursue excellence.
+            </p>
 
-        <p>
-          Sathya Speed Skating Academy was founded in 2004 by
-          <strong>Mr. Sathiyamoorthy</strong>, Founder &amp; Chief Coach. His remarkable journey in competitive skating
-          and coaching has inspired hundreds of athletes to pursue excellence.
-        </p>
+            <p>
+              In 2012, <strong>Mr. Sekar</strong> joined as Secretary of SSSA Vellore, and along with Mr. Sathiyamoorthy,
+              they jointly established <strong>SSSA Vellore</strong> at Velapadi. Since then the academy has produced
+              several National Medalists from Vellore while continuing the proud legacy of SSSA.
+            </p>
 
-        <p>
-          In 2012, <strong>Mr. Sekar</strong> joined as Secretary of SSSA Vellore, and along with Mr. Sathiyamoorthy,
-          they jointly established <strong>SSSA Vellore</strong> at Velapadi. Since then the academy has produced
-          several National Medalists from Vellore while continuing the proud legacy of SSSA.
-        </p>
+            <p>
+              Today, SSSA continues to provide professional coaching, discipline, fitness and national level exposure for
+              young athletes.
+            </p>
 
-        <p>
-          Today, SSSA continues to provide professional coaching, discipline, fitness and national level exposure for
-          young athletes.
-        </p>
+          </div>
+          <button type="button" class="read-more-btn" id="readMoreBtn">Read More</button>
+        </div>
       </div>
     </div>
   </div>
@@ -139,21 +144,20 @@
 
 			<div class="leader-info">
 
-				<span class="leader-tag">
-					Founder & Chief Coach
-				</span>
+				<span class="leader-tag">Founder & Chief Coach</span>
 
 				<h3>Mr. Sathiyamoorthy</h3>
+        <div class="leader-bio collapsed">
+          <p>
+              Sathya Speed Skating Academy was founded in 2004 by
+              <strong>Mr. Sathiyamoorthy</strong>, whose passion for skating and commitment towards athlete development
+              created the foundation of SSSA.
+              With his vision, discipline and coaching excellence, SSSA has grown into a respected skating academy nurturing
+              young athletes and creating opportunities for competitive skaters.
+          </p>
+        </div>
 
-				<p>
-				<p>
-						Sathya Speed Skating Academy was founded in 2004 by
-						<strong>Mr. Sathiyamoorthy</strong>, whose passion for skating and commitment towards athlete development
-						created the foundation of SSSA.
-						With his vision, discipline and coaching excellence, SSSA has grown into a respected skating academy nurturing
-						young athletes and creating opportunities for competitive skaters.
-					</p>
-				</p>
+        <button class="bio-toggle-btn">Read More</button>
 
 				<div class="leader-achievements">
 					<span>🏆 Founder of Sathya Speed Skating Academy</span>
@@ -463,6 +467,12 @@
       </article>
 
     </div>
+    <div class="slider-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+  </div>
+
 
   </div>
 
@@ -661,7 +671,7 @@
 
 <!-- ================= FOOTER ================= -->
 
-<footer class="footer">
+<footer class="footer-desktop">
   <div class="footer-container">
     <!-- Column 1 -->
     <div class="footer-column">
@@ -683,12 +693,10 @@
     <div class="footer-column center-column">
       <h3>Contact Us</h3>
       <p>
-        <i class="fa-solid fa-phone"></i>
-        +91 86109 69661
+        <i class="fas fa-phone"></i> +918610969661
       </p>
       <p>
-        <i class="fa-solid fa-envelope"></i>
-        sssavellore@gmail.com
+        <a class="mail" href="mailto:sssavellore@gmail.com?subject=SSSA Enquiry">✉️ Email</a>
       </p>
       <div class="social-icons">
         <a href="https://wa.me/918610969661" target="_blank">
@@ -700,19 +708,57 @@
       </div>
     </div>
 
+    
+
     <!-- Column 3 -->
     <div class="footer-column">
       <h3>Training Centres</h3>
       <ul class="footer-centres">
-        <li>Velapadi (Main Branch)</li>
-        <li>Katpadi</li>
-        <li>Tirumani <span>(Opening Soon)</span></li>
-      </ul>
+        <li>📍 Velapadi (Main Branch)</li>
+        <li>📍 Katpadi</li>
+        <li>📍 Tirumani <span class="opening">Opening Soon</span></li>
+    </ul>
     </div>
   </div>
   <div class="footer-bottom">
     © 2026 SSSA Vellore. All Rights Reserved.
   </div>
+</footer>
+
+<footer class="mobile-footer">
+
+    <div class="footer-brand">
+        <img src="assets/images/logo.png" alt="SSSA Logo">
+        <h3>SSSA VELLORE</h3>
+        <p>Building Champions. Building Futures.</p>
+    </div>
+
+    <div class="footer-actions">
+        <a href="tel:+918610969661"><i class="fas fa-phone"></i> Call</a>
+        <a href="mailto:sssavellore@gmail.com?subject=SSSA Enquiry">✉️ Email</a>
+    </div>
+
+    <div class="footer-centres">
+        <h4>Training Centres</h4>
+
+        <p>📍 Velapadi (Main Branch)</p>
+        <p>📍 Katpadi</p>
+        <p>📍 Tirumani <span>Coming Soon</span></p>
+    </div>
+
+    <div class="footer-social">
+        <a href="https://wa.me/918610969661" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/sathyaspeedskatingacademy/" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+
+    <div class="footer-copyright">
+        © 2026 SSSA Vellore. All Rights Reserved.
+    </div>
+
 </footer>
 
 <!-- ================= GALLERY LIGHTBOX ================= -->
